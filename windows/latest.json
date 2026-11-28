@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "notes": "First release of ProfStudyMate for Windows.",
+  "pub_date": "2026-11-18T14:18:00Z",
+  "installer_url": "https://github.com/studycase49-beep/Profstudymate-releases/raw/main/windows/ProfStudyMate_1.0.0_x64-setup.exe",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/studycase49-beep/Profstudymate-releases/raw/main/windows/ProfStudyMate_1.0.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSK3IrRmdrRXc2d25YdWx0djhFQUZzb096QTR5TlkwZzh1VWdZcVpZMTVaSlNveFIzYWFQbThwcVZ0eEhud1FFaDQ2M01Kak9HemlNOG9SallnZFdnU2o2c3lqYVFQYWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MDExNTMyCWZpbGU6UHJvZlN0dWR5TWF0ZV8xLjAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjAKTmJuYWpTeXNSSVovaFlLZllJYjF6am5ROGM4bVlwcHV3V2lEeU5vR0lZWjZRbG9vdWhIUFNyTkRtWmJTK0d4dmp5bTM4K3VuM2paeHJlUzRUamsvREE9PQo="
+    }
+  }
+}
